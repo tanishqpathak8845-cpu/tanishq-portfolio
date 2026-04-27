@@ -1,0 +1,907 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #000000, #0f2027);
+    color: white;
+    text-align: center;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.4);
+    /* transparent */
+    /* backdrop-filter: blur(10px); */
+    /* glass effect */
+    color: white;
+    padding: 20px;
+}
+
+section {
+    margin: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    /* backdrop-filter: blur(10px); */
+    transition: 0.3s;
+}
+
+header:hover {
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+section:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+#typing::after {
+    content: "|";
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes boderAnim {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.card {
+    background: #111;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 200px;
+}
+
+.card:hover {
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.bar {
+    width: 80%;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 10px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+}
+
+/* bar hover effect */
+.bar:hover .progress {
+    box-shadow: 0 0 20px #00ffcc,
+        0 0 40px #00ffcc,
+        0 0 60px #00ccff;
+    transform: scaleY(1.2);
+}
+
+/* progress bar glow */
+.progress {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #00ffcc, #00ccff);
+    border-radius: 10px;
+    transition: width 1.5s ease;
+
+    /* glow */
+    box-shadow: 0 0 10px #00ffcc,
+        0 0 20px #00ffcc,
+        0 0 40px #00ccff;
+}
+
+input,
+textarea {
+    width: 80%;
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00ffcc;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00ccaa;
+}
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #00ffcc;
+    margin-top: 10px;
+    transition: 0.4s;
+    background: transparent;
+}
+
+.profile:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00ffcc, 0 0 50px #00ffcc, 0 0 75px #00ffcc;
+}
+
+.profile:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 30px #00ffcc;
+}
+
+.profile {
+    border: 3px solid transparent;
+    background: linear-gradient(black, black) padding-box,
+        linear-gradient(45deg, #00ffcc, #ff00ff) border-box;
+}
+
+#typing::after {
+    content: "|";
+    margin-left: 5px;
+    color: #00ffcc;
+    text-shadow: 0 0 5px #00ffcc,
+        0 0 10px #00ffcc,
+        0 0 20px #00ffcc;
+    animation: blinkGlow 1s infinite;
+}
+
+@keyframes blinkGlow {
+
+    0%,
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 10px #00ffcc,
+            0 0 20px #00ffcc,
+            0 0 40px #00ffcc;
+    }
+
+    50% {
+        opacity: 0;
+        text-shadow: none;
+    }
+}
+
+/* Button */
+#chatbot-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #00ffcc;
+    color: black;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Chatbox */
+#chatbox {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 250px;
+    background: #111;
+    border-radius: 10px;
+    display: none;
+    overflow: hidden;
+}
+
+/* Header */
+#chat-header {
+    background: #00ffcc;
+    color: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Body */
+#chat-body {
+    height: 200px;
+    overflow-y: auto;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* Input */
+#userInput {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+
+/* 🌌 Aurora Background */
+/* .aurora {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+} */
+
+/* layers */
+/* .aurora::before,
+.aurora::after {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 50% 50%, rgba(0, 255, 200, 0.2), transparent 60%),
+        radial-gradient(circle at 30% 70%, rgba(0, 150, 255, 0.2), transparent 60%),
+        radial-gradient(circle at 70% 30%, rgba(150, 0, 255, 0.2), transparent 60%);
+    animation: auroraMove 20s linear infinite;
+} */
+
+/* second layer for depth */
+/* .aurora::after {
+    animation-duration: 35s;
+    opacity: 0.6;
+} */
+
+/* animation */
+/* @keyframes auroraMove {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    50% {
+        transform: translate(-10%, -10%) rotate(180deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(360deg);
+    }
+} */
+
+#network {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: black;
+}
+
+/* subtle glitch */
+body {
+    animation: glitch 6s infinite;
+}
+
+@keyframes glitch {
+
+    0%,
+    100% {
+        filter: none;
+    }
+
+    50% {
+        filter: contrast(105%) brightness(105%);
+    }
+}
+
+#themeToggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    color: white;
+    transition: 0.3s;
+}
+
+#themeToggle:hover {
+    box-shadow: 0 0 15px #00ffcc;
+    transform: scale(1.1);
+}
+
+/* LIGHT MODE */
+.light-mode {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* DARK MODE (default) */
+.dark-mode {
+    background: #000000;
+    color: #ffffff;
+}
+
+/* hidden state
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+/* show animation */
+/* .show {
+    opacity: 1;
+    transform: translateY(0);
+}  */
+
+.hidden {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    filter: blur(5px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+}
+
+/* project card */
+.card {
+    width: 250px;
+    padding: 20px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+
+    /* 3D effect */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    transform-style: preserve-3d;
+}
+
+/* hover 3D tilt */
+.card:hover {
+    transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+
+    /* glow */
+    box-shadow: 0 0 20px #00ffcc,
+        0 0 40px #00ffcc;
+}
+
+/* optional: smooth container perspective */
+.projects {
+    perspective: 1000px;
+}
+
+/* stats section */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    text-align: center;
+}
+
+/* stat box */
+.stat {
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* number */
+.stat h2 {
+    font-size: 40px;
+    color: #00ffcc;
+
+    text-shadow: 0 0 10px #00ffcc,
+        0 0 20px #00ffcc;
+}
+
+/* label */
+.stat p {
+    margin-top: 5px;
+}
+
+/* achievements section */
+.achievements {
+    text-align: center;
+}
+
+/* container */
+.ach-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* card */
+.ach-card {
+    width: 250px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    transition: 0.4s;
+    color: white;
+}
+
+/* hover effect */
+.ach-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 20px #00ffcc,
+        0 0 40px #00ffcc;
+}
+
+/* icon style */
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+/* hover pe icon animation */
+.ach-card:hover .icon {
+    transform: scale(1.2) rotate(5deg);
+    text-shadow: 0 0 15px #00ffcc,
+        0 0 30px #00ffcc;
+}
+
+/* services section */
+.services {
+    text-align: center;
+}
+
+/* container */
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* card */
+.service-card {
+    width: 260px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    transition: 0.4s;
+    color: white;
+    cursor: pointer;
+}
+
+/* hover effect */
+.service-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 20px #00ffcc,
+        0 0 40px #00ffcc;
+}
+
+/* icon animation */
+.s-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+/* icon hover */
+.service-card:hover .s-icon {
+    transform: scale(1.3) rotate(8deg);
+    text-shadow: 0 0 15px #00ffcc;
+}
+
+/* price */
+.price {
+    margin: 10px 0;
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+/* button */
+.service-card button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #00ffcc;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* button hover */
+.service-card button:hover {
+    box-shadow: 0 0 15px #00ffcc;
+    transform: scale(1.1);
+}
+
+/* CONTACT SECTION FIX */
+.contact input,
+.contact textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 10px;
+
+    /* glass effect 🔥 */
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+
+    backdrop-filter: blur(10px);
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* 🔥 MAIN CONTACT GLASS STYLE */
+.contact input,
+.contact textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+    /* glass */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+
+    backdrop-filter: blur(10px);
+    outline: none;
+}
+
+/* placeholder */
+.contact input::placeholder,
+.contact textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* focus glow */
+.contact input:focus,
+.contact textarea:focus {
+    border: 1px solid #00ffcc;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+#chatbot-icon {
+    position: fixed;
+    /* 🔥 main magic */
+    bottom: 20px;
+    right: 20px;
+
+
+
+    width: 60px;
+    height: 60px;
+    background: #00ffcc;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    z-index: 1000;
+
+    transition: 0.3s;
+}
+
+/* hover effect */
+#chatbot-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00ffcc,
+        0 0 30px #00ffcc;
+}
+
+/* button style */
+#sendBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #00ffcc;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* hover */
+#sendBtn:hover {
+    box-shadow: 0 0 15px #00ffcc;
+    transform: scale(1.05);
+}
+
+/* loading state */
+.loading {
+    background: #555 !important;
+    color: white;
+    pointer-events: none;
+}
+
+/* success state */
+.success {
+    background: green !important;
+    color: white;
+}
+
+/* 📱 MOBILE RESPONSIVE FIX */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    .profile {
+        width: 110px;
+        height: 110px;
+    }
+
+    h1,
+    .name {
+        font-size: 32px;
+    }
+
+    #typing {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    section {
+        margin: 15px 10px;
+        padding: 18px 10px;
+    }
+
+    .stats,
+    .ach-container,
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card,
+    .ach-card,
+    .service-card {
+        width: 85%;
+        max-width: 320px;
+    }
+
+    .bar {
+        width: 90%;
+    }
+
+    .contact input,
+    .contact textarea {
+        width: 90%;
+    }
+
+    #themeToggle {
+        top: 10px;
+        right: 10px;
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+
+    #chatbot-icon,
+    #chatbot-btn {
+        width: 50px;
+        height: 50px;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    #chatbox {
+        width: 90%;
+        right: 5%;
+        bottom: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1,
+    .name {
+        font-size: 26px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    .service-card,
+    .ach-card,
+    .card {
+        width: 92%;
+    }
+}
+
+/* badge */
+.badge {
+    display: inline-block;
+    background: #00ffcc;
+    color: black;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+/* features list */
+.features {
+    text-align: left;
+    margin-top: 10px;
+    padding-left: 15px;
+}
+
+.features li {
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+/* popup background */
+.popup {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+/* popup box */
+.popup-content {
+    background: #111;
+    color: white;
+    width: 80%;
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* close button */
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.popup-content {
+    animation: popupZoom 0.4s ease;
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+.popup-img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #00ffcc;
+}
+
+@keyframes popupZoom {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* hidden by default */
+.news-inline {
+    display: none;
+    margin-top: 15px;
+    animation: fadeIn 0.4s ease;
+}
+
+/* animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* progress bar */
+#progressBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: #00ffcc;
+    z-index: 9999;
+
+    box-shadow: 0 0 10px #00ffcc,
+        0 0 20px #00ffcc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* hover polish */
+.card:hover,
+.service-card:hover,
+.ach-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 20px #00ffcc,
+        0 0 40px #00ffcc;
+}
+
+/* button */
+button:hover,
+.demo-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+body {
+    cursor: crosshair;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    /* 👈 yaha spacing control hota hai */
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    padding: 12px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 500;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+/* hover */
+.social-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+.insta {
+    background: linear-gradient(45deg, #ff0055, #ff9900);
+    border: none;
+    color: white;
+}

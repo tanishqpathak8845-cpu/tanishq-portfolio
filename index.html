@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanishq's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="progressBar"></div>
+    <!-- <div class="aurora"></div> -->
+
+    <canvas id="network"></canvas>
+    <button id="themeToggle">🌙</button>
+
+    <header>
+        <img src="profile.jpg" alt="My photo" class="profile">
+        <h1>Tanishq Pathak </h1>
+        <p id="typing"></p>
+    </header>
+
+    <section class="hidden">
+        <h2>About Me</h2>
+        <p>I Am Passionate Coder Learning Python, Web Development and AI</p>
+    </section>
+
+    <section class="stats hidden">
+        <div class="stat">
+            <h2 class="count" data-target="5">0</h2>
+            <p>Projects</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="count" data-target="6">0</h2>
+            <p>Skills</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="count" data-target="2">0</h2>
+            <p>Years Learning</p>
+        </div>
+    </section>
+
+    <section class="hidden">
+        <h2>Skills</h2>
+
+        <p>Python</p>
+        <div class="bar">
+            <div class="progress" data-width="95%"></div>
+        </div>
+
+        <p>C++</p>
+        <div class="bar">
+            <div class="progress" data-width="85%"></div>
+        </div>
+
+        <p>HTML CSS</p>
+        <div class="bar">
+            <div class="progress" data-width="90%"></div>
+        </div>
+    </section>
+
+    <section class="hidden">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <span class="badge">🔥 Working Project</span>
+
+            <h3>Jarvis Voice Assistant</h3>
+
+            <p>
+                AI voice assistant built using Python that listens to commands,
+                speaks responses, and performs tasks like opening apps,
+                searching web, and more.
+            </p>
+
+            <ul class="features">
+                <li>🎤 Voice Recognition</li>
+                <li>🔊 Text to Speech</li>
+                <li>🌐 Open Websites</li>
+                <li>⚡ Fast Response</li>
+            </ul>
+            <button class="demo-btn" onclick="openProject()">View Details</button>
+
+        </div>
+
+        <div class="card">
+
+            <span class="badge coming">🚧 Coming Soon</span>
+
+            <h3>AI News Dashboard</h3>
+
+            <p>
+                A modern dashboard UI concept that will show AI and tech news.
+            </p>
+
+            <ul class="features">
+                <li>📰 AI News Cards</li>
+                <li>🔍 Category Filter</li>
+                <li>⚡ API Based Data</li>
+            </ul>
+
+            <button class="demo-btn" onclick="toggleNews(this)">View UI Demo</button>
+
+
+            <div class="news-inline">
+                <div class="news-demo-card">
+                    <h4>AI Breakthrough</h4>
+                    <p>Sample UI preview</p>
+                </div>
+
+                <div class="news-demo-card">
+                    <h4>Tech Trends</h4>
+                    <p>Future API data preview</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="achievements hidden">
+        <h2>🏆 Achievements</h2>
+
+        <div class="ach-container">
+
+            <div class="ach-card">
+                <div class="icon">🏆</div>
+                <h3>Python Course</h3>
+                <p>Completed Python from Beginner to Advanced</p>
+            </div>
+
+            <div class="ach-card">
+                <div class="icon">📜</div>
+                <h3>Web Development</h3>
+                <p>Built Multiple Projects using HTML, CSS, JS</p>
+            </div>
+
+            <div class="ach-card">
+                <div class="icon">🚀</div>
+                <h3>AI Project</h3>
+                <p>Created Jarvis Voice Assistant</p>
+            </div>
+
+            <section class="services hidden">
+                <h2>💡 Services</h2>
+
+                <div class="service-container">
+
+                    <div class="service-card">
+                        <div class="s-icon">🌐</div>
+                        <h3>Portfolio Website</h3>
+                        <p>Modern animated personal websites</p>
+                        <p class="price">₹999</p>
+                        <button onclick="hireMe()">Hire Me</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="s-icon">🐍</div>
+                        <h3>Python Projects</h3>
+                        <p>Automation scripts & tools</p>
+                        <p class="price">₹799</p>
+                        <button onclick="hireMe()">Hire Me</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="s-icon">🤖</div>
+                        <h3>AI Chatbot</h3>
+                        <p>Jarvis-like smart assistant</p>
+                        <p class="price">₹1499</p>
+                        <button onclick="hireMe()">Hire Me</button>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+    </div>
+    </section>
+
+
+    <section class="social hidden">
+
+        <h2>Let's Connect 🚀</h2>
+        <div class="social-links">
+
+            <a href="https://github.com/tanishqpathak8845-cpu" target="_blank" class="social-btn">
+                💻 GitHub
+            </a>
+
+            <a href="https://instagram.com/_tanishq_pathak_01_" target="_blank" class="social-btn insta">
+                📸 Instagram
+            </a>
+
+        </div>
+    </section>
+    <section class="contact hidden">
+        <h2>Contact</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <textarea id="message" placeholder="Message"></textarea>
+        <button id="sendBtn" onclick="sendMsg()">Send</button>
+
+    </section>
+
+
+    <!-- JARVIS BUTTON -->
+    <div id="chatbot-btn" onclick="toggleChat()">🤖</div>
+
+    <!-- CHATBOX -->
+    <div id="chatbox">
+        <div id="chat-header">
+            JARVIS 🤖
+            <span onclick="toggleChat()">✖</span>
+        </div>
+
+        <div id="chat-body"></div>
+        <input type="text" id="userInput" placeholder="Ask me something..."
+            onkeypress="if(event.key==='Enter') sendMessage()">
+
+
+    </div>
+
+    <div id="projectPopup" class="popup">
+        <div class="popup-content">
+            <span onclick="closeProject()" class="close">&times;</span>
+            <img src="jarvis.png" alt="Jarvis Project" class="popup-img">
+
+            <h2>Jarvis Voice Assistant</h2>
+
+            <p>
+                This is a real AI voice assistant built using Python.
+                It can listen, speak, and perform commands.
+            </p>
+
+            <ul>
+                <li>🎤 Voice Recognition</li>
+                <li>🔊 Speak Response</li>
+                <li>🌐 Open Websites</li>
+                <li>⚡ Fast Execution</li>
+            </ul>
+        </div>
+    </div>
+    <div id="newsPopup" class="popup">
+        <div class="popup-content">
+            <span onclick="closeNewsPopup()" class="close">&times;</span>
+
+            <h2>AI News Dashboard</h2>
+            <p class="badge coming">🚧 Coming Soon</p>
+
+            <div class="news-demo-card">
+                <h3>AI Breakthrough in 2026</h3>
+                <p>Sample news card preview for dashboard UI.</p>
+            </div>
+
+            <div class="news-demo-card">
+                <h3>New Tech Trends</h3>
+                <p>Future dashboard will fetch live news using API.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- <audio id="typeSound" src="type.mp3"></audio> -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
